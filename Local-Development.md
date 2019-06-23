@@ -6,6 +6,8 @@ Therefore the binary might not be compatible with your local system.
 
 The `headless` getter returns a boolean indicating if we are running on a serverless environment.
 
+If it returns false, it will have a bunch of side-effects:
+
 * the `args` getter will return different flags
   * `--single-process` flag will be omitted
   * `--start-maximized` flag with be present
@@ -14,6 +16,8 @@ The `headless` getter returns a boolean indicating if we are running on a server
   * `height=0` (maximized) instead of `height=1080`
 * the `font()` method becomes no-op to avoid polluting the user space
 * the `executablePath` getter returns `null` and Chromium / SwiftShader will **not** be extracted
+
+---
 
 It's possible to trick the `headless` getter into returning `true` by setting any of the following:
 
