@@ -13,5 +13,9 @@ It's possible to trick the `headless` getter into returning `true` by setting an
 * `FUNCTION_NAME` (used by Google Cloud Functions)
 * `FUNCTION_TARGET` (used by Google Cloud Functions)
 
-> Note that this is not recommended, as it may not be compatible with your system
+Additionally, to be able to use the bundled `iltorb` module, you need to be running Node 8.10 and set:
+
+* `AWS_EXECUTION_ENV=AWS_Lambda_nodejs8.10`
+
+> Note that this approach is not recommended, as it may not be compatible with your system.
 
