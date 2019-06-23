@@ -1,6 +1,6 @@
 This project is compiled specifically for AWS Lambda (Linux x64)
 
-Therefore the binary might not be compatible with your system.
+Therefore the binary might not be compatible with your local system.
 
 For this reason, the `headless` getter returns `false` which in turn will have a bunch of side-effects:
 
