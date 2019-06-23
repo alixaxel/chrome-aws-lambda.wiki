@@ -41,3 +41,7 @@ The suggested workaround is to install `puppeteer` as a development dependency.
 npm install chrome-aws-lambda puppeteer-core
 npm install puppeteer --save-dev
 ```
+
+The provided `puppeteer` getter will return the resolved `puppeteer` package.
+
+First it will try to load `puppeteer` (our `devDependency`) and only if that's not available, fallback to loading `puppeteer-core` - if `puppeteer-code` also can't be found, then an error is thrown.
