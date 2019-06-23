@@ -1,6 +1,6 @@
 This project is compiled specifically for AWS Lambda (Linux x64)
 
-Therefore the binary might not be compatible with your local system.
+Therefore the binary might not be compatible with your local system, making local development trickier.
 
 ## Background
 
@@ -31,4 +31,13 @@ Additionally, to use the bundled `iltorb` module, you need to be running Node 8.
 
 > Note that this approach is not recommended, as it may not be compatible with your system.
 
-***
+---
+
+## Workaround
+
+The suggested workaround is to install `puppeteer` as a development dependency.
+
+```shell
+npm install chrome-aws-lambda puppeteer-core
+npm install puppeteer --save-dev
+```
