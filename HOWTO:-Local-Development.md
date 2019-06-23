@@ -17,7 +17,8 @@ If it returns `false`, it will cause the following side-effects:
 * the `font()` method becomes no-op to avoid polluting the user space
 * the `executablePath` getter returns `null` and Chromium / SwiftShader will **not** be extracted
 
----
+
+### Environment Variables
 
 It's possible to trick the `headless` getter into returning `true` by setting any of the following:
 
