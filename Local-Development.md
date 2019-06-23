@@ -31,3 +31,4 @@ Additionally, to use the bundled `iltorb` module, you need to be running Node 8.
 
 > Note that this approach is not recommended, as it may not be compatible with your system.
 
+***
