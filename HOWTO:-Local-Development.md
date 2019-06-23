@@ -39,7 +39,7 @@ Additionally, to use the bundled `iltorb` module, you need to be running Node 8.
 The suggested workaround is to install `puppeteer` as a development dependency.
 
 ```shell
-npm install chrome-aws-lambda puppeteer-core --save-prod
+npm install puppeteer-core chrome-aws-lambda --save-prod
 npm install puppeteer --save-dev
 ```
 
