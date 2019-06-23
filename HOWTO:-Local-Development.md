@@ -9,12 +9,12 @@ The `headless` getter returns a boolean indicating if we are running on a server
 If it returns `false`, it will cause the following side-effects:
 
 * the `args` getter will return different flags
-  * `--single-process` flag will be omitted
-  * `--start-maximized` flag with be present
+  * `--single-process` flag will be _omitted_
+  * `--start-maximized` flag with be _present_
 * the `defaultViewport` getter will return a different configuration
   * `width=0` (maximized) instead of `width=1920`
   * `height=0` (maximized) instead of `height=1080`
-* the `font()` method becomes no-op to avoid polluting the user space
+* the `font()` method becomes _no-op_ to avoid polluting the user space
 * the `executablePath` getter returns `null` and Chromium / SwiftShader will **not** be extracted
 
 
