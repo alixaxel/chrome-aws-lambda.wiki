@@ -47,4 +47,4 @@ The provided `puppeteer` getter will return the resolved `puppeteer` package.
 
 First it will try to load `puppeteer` and, only if that's not available, fallback to loading `puppeteer-core` - if `puppeteer-code` is also not available, then a `MODULE_NOT_FOUND` error is thrown.
 
-As long as the deployment pipeline skips bundling `devDependencies`, this approach allows us to rely on `puppeteer` for local development and `puppeteer-core` for serverless deployments.
+As long as the deployment pipeline **skips bundling `devDependencies`**, this approach allows us to rely on `puppeteer` for local development and `puppeteer-core` for serverless deployments.
