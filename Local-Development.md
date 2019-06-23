@@ -6,7 +6,7 @@ Therefore the binary might not be compatible with your local system.
 
 The `headless` getter returns a boolean indicating if we are running on a serverless environment.
 
-If it returns false, it will have a bunch of side-effects:
+If it returns false, it will cause the following side-effects:
 
 * the `args` getter will return different flags
   * `--single-process` flag will be omitted
