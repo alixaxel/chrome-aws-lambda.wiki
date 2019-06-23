@@ -1,6 +1,6 @@
 This project is compiled specifically for AWS Lambda (Linux x64)
 
-Therefore the binary might not be compatible with your local system, making local development trickier.
+Therefore the binary might not be compatible with your local system, making development trickier.
 
 ## Background
 
