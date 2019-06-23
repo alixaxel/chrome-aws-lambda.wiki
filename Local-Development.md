@@ -11,7 +11,7 @@ For this reason, the `headless` getter returns `false` which in turn will have a
 * the `font()` method becomes no-op to avoid polluting the user space
 * the `executablePath` getter returns `null` and Chromium / SwiftShader will **not** be extracted
 
-It's possible to trick the `headless` getter into returning `true` by setting any of the following environment variables:
+It's possible to trick the `headless` getter into returning `true` by setting any of the following:
 
 * `AWS_LAMBDA_FUNCTION_NAME` (used by AWS Lambda)
 * `FUNCTION_NAME` (used by Google Cloud Functions)
