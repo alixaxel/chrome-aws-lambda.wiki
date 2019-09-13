@@ -32,6 +32,8 @@ Additionally, to use the bundled `iltorb` module, you need to be running Node 8.
 
 > Note that this approach is not recommended, as it may not be compatible with your system.
 
+On Node v10.16.0+, [native Brotli](https://nodejs.org/docs/latest-v10.x/api/zlib.html#zlib_class_zlib_brotlidecompress) is used instead, so the bundled `iltorb` is no longer necessary.
+
 ---
 
 ## Workaround
